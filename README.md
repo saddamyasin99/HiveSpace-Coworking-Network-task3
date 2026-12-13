@@ -169,3 +169,4 @@ A 2–3 minute demonstration of the
 HiveSpace Coworking network in Cisco Packet Tracer.
 
 Video Link: https://drive.google.com/file/d/1IEFlVyvsvjopFyRR4x97GmD0p7K36uhB/view?usp=drive_link
+On a cold start, the first ping packet may time out while ARP resolves the destination MAC address. Subsequent ping packets receive replies successfully.
