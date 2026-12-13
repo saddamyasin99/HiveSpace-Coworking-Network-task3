@@ -1,0 +1,54 @@
+Switch>
+Switch>en
+Switch#config ter
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#vlan 10
+Switch(config-vlan)#name Front-Desk
+Switch(config-vlan)#exit
+Switch(config)#vlan 20
+Switch(config-vlan)#name Staff
+Switch(config-vlan)#exit
+Switch(config)#vlan 30
+Switch(config-vlan)#name Coworking
+Switch(config-vlan)#exit
+Switch(config)#interface vlan 10
+
+Switch(config-if)#exit
+Switch(config)#interface range fa0/1-2
+Switch(config-if-range)#switchport mode access
+Switch(config-if-range)#switchport access vlan 10
+Switch(config-if-range)#
+%LINEPROTO-5-UPDOWN: Line protocol on Interface Vlan10, changed state to up
+exit
+Switch(config)#interface range fa0/3-4
+Switch(config-if-range)#switchport mode access
+Switch(config-if-range)#switchport access vlan 20
+Switch(config-if-range)#exit
+Switch(config)#interface range fa0/5-6
+Switch(config-if-range)#switchport mode access 
+Switch(config-if-range)#switchport access vlan 30
+Switch(config-if-range)#end
+Switch#
+%SYS-5-CONFIG_I: Configured from console by console
+
+Switch#write
+Building configuration...
+[OK]
+Switch#config ter
+Enter configuration commands, one per line.  End with CNTL/Z.
+Switch(config)#interface fa0/7
+Switch(config-if)#switchport mode trunk
+
+Switch(config-if)#
+%LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/7, changed state to down
+
+%LINEPROTO-5-UPDOWN: Line protocol on Interface FastEthernet0/7, changed state to up
+switchport trunk allowed vlan 10,20,30
+Switch(config-if)#no shutdown
+Switch(config-if)#end
+Switch#
+%SYS-5-CONFIG_I: Configured from console by console
+write
+Building configuration...
+[OK]
+Switch#
