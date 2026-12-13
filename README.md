@@ -163,3 +163,9 @@ The project demonstrates basic networking concepts including VLAN configuration,
 **Intern:** Saddam Yasin
 
 **Field:** Networking
+## Network Demonstration Video
+
+A 2–3 minute demonstration of the
+HiveSpace Coworking network in Cisco Packet Tracer.
+
+Video Link: https://drive.google.com/file/d/1IEFlVyvsvjopFyRR4x97GmD0p7K36uhB/view?usp=drive_link
