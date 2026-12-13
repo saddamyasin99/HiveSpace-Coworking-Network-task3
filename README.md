@@ -1,6 +1,4 @@
 # HiveSpace-Coworking-Network-task3
-Small documented office network in Cisco Packet Tracer
-# HiveSpace Coworking – Office Network
 
 ## 1. Project Overview
 
